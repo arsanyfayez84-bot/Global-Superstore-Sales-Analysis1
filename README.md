@@ -1,4 +1,4 @@
-# 📊 Global Superstore Sales Analysis
+#  Global Superstore Sales Analysis
 
 ## Project Overview
 
@@ -55,9 +55,8 @@ The analysis was performed using Microsoft Excel and focuses on helping business
 
 ---
 
-## Files Included
+## Dashboard :
+![Dashboard1]()
 
-- Global_Superstore2.xlsx
-- Dashboard Screenshots
-- Project Documentation
+
 
