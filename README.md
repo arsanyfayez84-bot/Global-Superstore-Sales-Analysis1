@@ -56,7 +56,7 @@ The analysis was performed using Microsoft Excel and focuses on helping business
 ---
 
 ## Dashboard :
-![Dashboard1]()
+![Dashboard1](https://github.com/arsanyfayez84-bot/Global-Superstore-Sales-Analysis1/blob/main/HOME.png)
 
 
 
