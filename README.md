@@ -60,4 +60,4 @@ The analysis was performed using Microsoft Excel and focuses on helping business
 
 ![Dashboard2](https://github.com/arsanyfayez84-bot/Global-Superstore-Sales-Analysis1/blob/main/product.png)
 
-![Dashboard3]()
+![Dashboard3](https://github.com/arsanyfayez84-bot/Global-Superstore-Sales-Analysis1/blob/main/Customer.png)
